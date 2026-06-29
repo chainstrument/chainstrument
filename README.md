@@ -56,20 +56,6 @@ I build web apps that are fast, readable, and easy to maintain.
 
 ---
 
-## 🚀 Projects
-
-<!-- Remplace REPO_1 et REPO_2 par tes vrais noms de dépôts -->
-<p align="center">
-  <a href="https://github.com/chainstrument/REPO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=chainstrument&repo=REPO_1&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/chainstrument/REPO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=chainstrument&repo=REPO_2&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
----
-
 ## 🌱 Currently exploring
 
 - TypeScript — stricter typing, better architecture  
