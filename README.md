@@ -1,7 +1,7 @@
-# Hey, I'm chainstrument 👋
+# chainstrument
 
-I'm a developer who likes building things from scratch — clean interfaces, solid backends, and everything in between.  
-Currently crafting web apps and exploring what's possible with modern tooling.
+Developer focused on clean interfaces and solid backends — full-stack, from scratch.  
+I build web apps that are fast, readable, and easy to maintain.
 
 ---
 
@@ -50,14 +50,31 @@ Currently crafting web apps and exploring what's possible with modern tooling.
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=chainstrument&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chainstrument&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=chainstrument&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-## 🚀 What I'm up to
+## 🚀 Projects
 
-- 🔨 Building web apps with React & Node.js
-- 📦 Exploring full-stack patterns and clean architecture
-- 🌱 Always learning — currently diving deeper into TypeScript and DevOps
+<!-- Remplace REPO_1 et REPO_2 par tes vrais noms de dépôts -->
+<p align="center">
+  <a href="https://github.com/chainstrument/REPO_1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=chainstrument&repo=REPO_1&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/chainstrument/REPO_2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=chainstrument&repo=REPO_2&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+---
+
+## 🌱 Currently exploring
+
+- TypeScript — stricter typing, better architecture  
+- DevOps — CI/CD pipelines, containers, infra as code  
+- Clean patterns in full-stack apps  
 
 ---
 
