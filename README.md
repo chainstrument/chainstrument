@@ -56,6 +56,16 @@ I build web apps that are fast, readable, and easy to maintain.
 
 ---
 
+## 🚀 Projects
+
+| App | Description |
+|-----|-------------|
+| [**Patternal**](https://patternal-web.vercel.app/) | Learning platform to master software design patterns through hands-on practice — pattern library, comparisons, and progress tracking. |
+| [**Job Watcher**](https://job-watcher-rho.vercel.app/) | Monitors job postings and sends alerts for new opportunities — customizable filters, multi-source aggregation, GitHub login. |
+| [**Tech Watcher**](https://tech-watcher-two.vercel.app/) | Real-time tech news aggregator pulling from Hacker News and Lobsters — a live feed of trending stories in software and open source. |
+
+---
+
 ## 🌱 Currently exploring
 
 - TypeScript — stricter typing, better architecture  
